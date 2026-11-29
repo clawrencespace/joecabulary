@@ -11678,5 +11678,70 @@
       "culture",
       "tone"
     ]
+  },
+  {
+    "word": "traduce",
+    "pronunciation": "truh-DOOS",
+    "ipa": "trəˈdus",
+    "soundsLike": "Truh as at the start of tremendous; DOOS rhymes with loose.",
+    "partOfSpeech": "verb",
+    "definition": "To damage someone’s reputation through false or malicious statements.",
+    "origin": "From Latin traducere, to lead across or display, which developed the sense of exposing someone to disgrace.",
+    "nuance": "Stronger than criticize: it implies defamatory or malicious misrepresentation, not merely a harsh but fair assessment.",
+    "example": "We can challenge his decision without traducing his character.",
+    "date": "2026-11-29",
+    "tags": [
+      "rhetoric",
+      "ethics"
+    ]
+  },
+  {
+    "word": "replete",
+    "pronunciation": "rih-PLEET",
+    "ipa": "rɪˈplit",
+    "soundsLike": "Rih as in return; PLEET sounds like pleat.",
+    "partOfSpeech": "adjective",
+    "definition": "Filled or abundantly supplied with something.",
+    "origin": "From Latin repletus, filled up, from replere, to fill again or fill completely.",
+    "nuance": "Usually replete with. Stronger than containing, but it does not mean complete; a report replete with examples may still omit essential evidence.",
+    "example": "The proposal is replete with features but says almost nothing about migration.",
+    "date": "2026-11-29",
+    "tags": [
+      "analysis",
+      "usage"
+    ]
+  },
+  {
+    "word": "insouciant",
+    "pronunciation": "in-SOO-see-unt",
+    "ipa": "ɪnˈsusiənt",
+    "soundsLike": "In as in pin; SOO as in soup; see as in seaside; unt as at the end of distant.",
+    "partOfSpeech": "adjective",
+    "definition": "Casually unconcerned or free from worry.",
+    "origin": "From French insouciant, not worrying, from in-, not, and soucier, to worry.",
+    "nuance": "Can convey appealing ease or inappropriate carelessness. Unlike resilient, it describes a lack of concern, not demonstrated recovery from adversity.",
+    "example": "He sounded a little too insouciant about a rollback we have never tested.",
+    "date": "2026-11-29",
+    "tags": [
+      "temperament",
+      "leadership"
+    ]
+  },
+  {
+    "word": "astringent",
+    "pronunciation": "uh-STRIN-junt",
+    "ipa": "əˈstrɪndʒənt",
+    "soundsLike": "Uh as in about; STRIN as in string without the final g sound; junt rhymes with hunt, starting with the j in jump.",
+    "partOfSpeech": "adjective",
+    "definition": "Sharp or drying to the taste; figuratively, sharply critical or severe in expression.",
+    "origin": "From Latin astringere, to bind tight, from ad-, toward, and stringere, to draw tight.",
+    "nuance": "Literally describes the puckering, drying sensation of substances such as strong tea, not simply bitterness. Figuratively suggests bracing sharpness rather than indiscriminate hostility.",
+    "example": "I liked the critic’s astringent take on an album everyone else was treating as sacred.",
+    "date": "2026-11-29",
+    "tags": [
+      "culture",
+      "criticism",
+      "taste"
+    ]
   }
 ]

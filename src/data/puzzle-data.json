@@ -1756,5 +1756,94 @@
         "direction": "across"
       }
     ]
+  },
+  {
+    "slug": "sunday-2026-11-29",
+    "title": "Insouciant Effects",
+    "eyebrow": "Sunday No. 023 · Live",
+    "date": "November 29, 2026",
+    "size": 15,
+    "entries": [
+      {
+        "number": 1,
+        "answer": "INSOUCIANT",
+        "clue": "Casually unconcerned or free from worry",
+        "row": 0,
+        "col": 1,
+        "direction": "across"
+      },
+      {
+        "number": 2,
+        "answer": "SOBRIQUET",
+        "clue": "A nickname or descriptive name used in place of a person’s actual name",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      },
+      {
+        "number": 3,
+        "answer": "PLEONASM",
+        "clue": "The use of more words than are needed to convey a meaning",
+        "row": 0,
+        "col": 13,
+        "direction": "down"
+      },
+      {
+        "number": 4,
+        "answer": "RHAPSODIC",
+        "clue": "Expressing intense, often extravagant enthusiasm or delight",
+        "row": 1,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "number": 5,
+        "answer": "DIACHRONIC",
+        "clue": "Examining how something develops or changes over time",
+        "row": 4,
+        "col": 2,
+        "direction": "across"
+      },
+      {
+        "number": 6,
+        "answer": "INTRACTABLE",
+        "clue": "Very difficult to manage, resolve, or bring under control",
+        "row": 4,
+        "col": 10,
+        "direction": "down"
+      },
+      {
+        "number": 7,
+        "answer": "DISEQUILIBRIUM",
+        "clue": "A state of imbalance among opposing forces or interacting parts",
+        "row": 7,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "number": 8,
+        "answer": "VIRTUOSITY",
+        "clue": "Exceptional technical skill in an art or demanding activity",
+        "row": 10,
+        "col": 2,
+        "direction": "across"
+      },
+      {
+        "number": 9,
+        "answer": "INCORRIGIBLE",
+        "clue": "Not susceptible to correction or reform",
+        "row": 12,
+        "col": 1,
+        "direction": "across"
+      },
+      {
+        "number": 10,
+        "answer": "ASTRINGENT",
+        "clue": "Sharp or drying to the taste; figuratively, sharply critical or severe in expression",
+        "row": 14,
+        "col": 3,
+        "direction": "across"
+      }
+    ]
   }
 ]
