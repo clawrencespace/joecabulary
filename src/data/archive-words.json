@@ -11743,5 +11743,70 @@
       "criticism",
       "taste"
     ]
+  },
+  {
+    "word": "countenance",
+    "pronunciation": "KOWN-tuh-nuns",
+    "ipa": "ˈkaʊntənəns",
+    "soundsLike": "KOWN rhymes with town; tuh as in today; nuns sounds like nuns.",
+    "partOfSpeech": "verb",
+    "definition": "To approve of or tolerate something.",
+    "origin": "From Old French contenance, bearing or demeanor, ultimately from Latin continere, to hold together.",
+    "nuance": "Often used negatively: refusing to countenance a proposal means refusing to accept or tolerate it, not merely refusing to discuss it. As a noun, it means a face or facial expression.",
+    "example": "I would not countenance skipping the security review just to hit an arbitrary date.",
+    "date": "2026-11-30",
+    "tags": [
+      "leadership",
+      "usage"
+    ]
+  },
+  {
+    "word": "celerity",
+    "pronunciation": "suh-LAIR-uh-tee",
+    "ipa": "səˈlɛrəti",
+    "soundsLike": "Suh as in support; LAIR sounds like lair; uh as in about; tee sounds like tea.",
+    "partOfSpeech": "noun",
+    "definition": "Swiftness in action or movement.",
+    "origin": "From Latin celeritas, swiftness, from celer, swift.",
+    "nuance": "More formal than speed; emphasizes prompt execution, not haste or carelessness. Best used sparingly rather than as a fancy substitute for every mention of speed.",
+    "example": "The team handled the incident with impressive celerity, but the follow-up took weeks.",
+    "date": "2026-11-30",
+    "tags": [
+      "execution",
+      "tempo"
+    ]
+  },
+  {
+    "word": "inscrutable",
+    "pronunciation": "in-SKROO-tuh-buhl",
+    "ipa": "ɪnˈskrutəbəl",
+    "soundsLike": "In sounds like in; SKROO sounds like screw; tuh as in today; buhl as at the end of double.",
+    "partOfSpeech": "adjective",
+    "definition": "Difficult or impossible to understand or interpret.",
+    "origin": "From Latin inscrutabilis, unsearchable, from in-, not, and scrutari, to examine closely.",
+    "nuance": "Describes something that resists interpretation, such as a motive, expression, or system behavior; it does not necessarily imply deliberate concealment.",
+    "example": "The vendor’s pricing is inscrutable; I still cannot tell what doubles our bill.",
+    "date": "2026-11-30",
+    "tags": [
+      "analysis",
+      "communication"
+    ]
+  },
+  {
+    "word": "leitmotif",
+    "pronunciation": "LYTE-moh-teef",
+    "ipa": "ˈlaɪtmoʊˌtif",
+    "soundsLike": "LYTE sounds like light; moh sounds like mow; teef rhymes with reef.",
+    "partOfSpeech": "noun",
+    "definition": "A recurring musical theme, or a recurring idea or image in a work or discussion.",
+    "origin": "From German Leitmotiv, leading motif, combining leiten, to lead, and Motiv, motif.",
+    "nuance": "More than a repeated detail: a leitmotif helps connect a work or discussion through a recognizable theme. In music, it is often associated with a character, place, or idea.",
+    "example": "Distrust of institutions is the leitmotif running through the whole album.",
+    "date": "2026-11-30",
+    "tags": [
+      "music",
+      "culture",
+      "rhetoric"
+    ]
   }
 ]
