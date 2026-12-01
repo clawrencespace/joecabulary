@@ -11808,5 +11808,69 @@
       "culture",
       "rhetoric"
     ]
+  },
+  {
+    "word": "presumption",
+    "pronunciation": "prih-ZUMP-shun",
+    "ipa": "prɪˈzʌmpʃən",
+    "soundsLike": "Prih as at the start of presume; ZUMP rhymes with bump; shun sounds like shun.",
+    "partOfSpeech": "noun",
+    "definition": "An assumption accepted provisionally until contrary evidence appears.",
+    "origin": "From Latin praesumere, to take beforehand, through praesumptio.",
+    "nuance": "A presumption is a starting position, not proof. It can also mean overstepping what is appropriate; that is a distinct sense.",
+    "example": "Our presumption should be that the existing behavior matters until we understand who depends on it.",
+    "date": "2026-12-01",
+    "tags": [
+      "reasoning",
+      "decisions"
+    ]
+  },
+  {
+    "word": "remonstrate",
+    "pronunciation": "rih-MON-strayt",
+    "ipa": "rɪˈmɑnstreɪt",
+    "soundsLike": "Rih as in remember; MON rhymes with con; strayt sounds like straight.",
+    "partOfSpeech": "verb",
+    "definition": "To protest or object earnestly, typically by presenting reasons.",
+    "origin": "From Latin remonstrare, to show or point out, from re- and monstrare, to show.",
+    "nuance": "Usually remonstrate with someone about something. Stronger and more formal than disagree, but not necessarily an angry denunciation.",
+    "example": "I had to remonstrate with the vendor about charging us for a feature they still have not delivered.",
+    "date": "2026-12-01",
+    "tags": [
+      "communication",
+      "disagreement"
+    ]
+  },
+  {
+    "word": "redoubtable",
+    "pronunciation": "rih-DOW-tuh-buhl",
+    "ipa": "rɪˈdaʊtəbəl",
+    "soundsLike": "Rih as in remember; DOW rhymes with cow; tuh as in today; buhl as at the end of double.",
+    "partOfSpeech": "adjective",
+    "definition": "Formidable enough to inspire respect or apprehension.",
+    "origin": "From Old French redoutable, feared, from redouter, to dread.",
+    "nuance": "Often admiring: a redoubtable opponent deserves serious respect. It does not mean doubtful or questionable; the b is silent.",
+    "example": "Their new CTO is a redoubtable competitor; she has built this kind of platform twice before.",
+    "date": "2026-12-01",
+    "tags": [
+      "leadership",
+      "assessment"
+    ]
+  },
+  {
+    "word": "dilettante",
+    "pronunciation": "dil-uh-TAHNT",
+    "ipa": "ˌdɪləˈtɑnt",
+    "soundsLike": "Dil rhymes with hill; uh as in about; TAHNT rhymes with font in the common American pronunciation.",
+    "partOfSpeech": "noun",
+    "definition": "Someone with a superficial rather than serious or sustained engagement in an activity or field.",
+    "origin": "From Italian dilettante, one who delights, from dilettare, to delight, ultimately Latin delectare.",
+    "nuance": "Usually dismissive in modern English. Not a neutral synonym for amateur: an unpaid enthusiast can have deep expertise.",
+    "example": "I am a dilettante when it comes to jazz theory, but I love hearing how those harmonies work.",
+    "date": "2026-12-01",
+    "tags": [
+      "culture",
+      "expertise"
+    ]
   }
 ]
