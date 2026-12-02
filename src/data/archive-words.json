@@ -11872,5 +11872,69 @@
       "culture",
       "expertise"
     ]
+  },
+  {
+    "word": "agglomeration",
+    "pronunciation": "uh-glom-uh-RAY-shun",
+    "ipa": "əˌɡlɑməˈreɪʃən",
+    "soundsLike": "Uh as in about; glom rhymes with mom; RAY sounds like ray; shun as in motion.",
+    "partOfSpeech": "noun",
+    "definition": "A collection or mass formed by gathering things together.",
+    "origin": "From Latin agglomerare, to wind into a ball, from ad-, toward, and glomus, a ball of yarn.",
+    "nuance": "Often suggests a loosely assembled mass rather than an integrated whole. In economics, it can describe the clustering of firms and people and its benefits.",
+    "example": "What we have is an agglomeration of internal tools, not yet a coherent platform.",
+    "date": "2026-12-02",
+    "tags": [
+      "systems",
+      "economics"
+    ]
+  },
+  {
+    "word": "concision",
+    "pronunciation": "kun-SIZH-un",
+    "ipa": "kənˈsɪʒən",
+    "soundsLike": "Kun as at the start of concern; SIZH has the vowel in sit and the middle consonant of vision; un as at the end of vision.",
+    "partOfSpeech": "noun",
+    "definition": "The quality of expressing much in few words without unnecessary detail.",
+    "origin": "From Latin concisio, a cutting up, from concidere, to cut up or cut short.",
+    "nuance": "Not just brevity: concision removes excess while preserving meaning. A short but cryptic update is not necessarily a concise one.",
+    "example": "The memo could use more concision, but keep the paragraph explaining the trade-off.",
+    "date": "2026-12-02",
+    "tags": [
+      "writing",
+      "communication"
+    ]
+  },
+  {
+    "word": "convivial",
+    "pronunciation": "kun-VIV-ee-ul",
+    "ipa": "kənˈvɪviəl",
+    "soundsLike": "Kun as at the start of concern; VIV rhymes with give; ee as in see; ul as at the end of usual.",
+    "partOfSpeech": "adjective",
+    "definition": "Friendly, lively, and enjoyable, especially in social company.",
+    "origin": "From Latin convivialis, relating to a feast, from convivium, a banquet, literally living together.",
+    "nuance": "Describes sociable people or a warmly social atmosphere, not merely something convenient or agreeable. Often associated with shared food, drinks, and conversation.",
+    "example": "The place was convivial enough that we stayed for another round after the show.",
+    "date": "2026-12-02",
+    "tags": [
+      "culture",
+      "social"
+    ]
+  },
+  {
+    "word": "depredation",
+    "pronunciation": "dep-ruh-DAY-shun",
+    "ipa": "ˌdɛprəˈdeɪʃən",
+    "soundsLike": "Dep rhymes with step; ruh as at the start of report; DAY sounds like day; shun as in motion.",
+    "partOfSpeech": "noun",
+    "definition": "An act of plundering or destructive damage.",
+    "origin": "From Latin depraedari, to plunder, from de- and praeda, booty or prey.",
+    "nuance": "Often plural: the depredations of something are its damaging or ravaging effects. Stronger than ordinary wear, and unrelated to depreciation in accounting.",
+    "example": "The old fence has survived the weather, but not the depredations of the termites.",
+    "date": "2026-12-02",
+    "tags": [
+      "description",
+      "damage"
+    ]
   }
 ]
