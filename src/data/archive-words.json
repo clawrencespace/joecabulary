@@ -11936,5 +11936,69 @@
       "description",
       "damage"
     ]
+  },
+  {
+    "word": "commingle",
+    "pronunciation": "kuh-MING-gul",
+    "ipa": "kəˈmɪŋɡəl",
+    "soundsLike": "Kuh as at the start of commit; MING as in mingle; gul as at the end of single.",
+    "partOfSpeech": "verb",
+    "definition": "To mix together, especially things that could be kept separate.",
+    "origin": "From com-, together, and mingle, an English word of Germanic origin.",
+    "nuance": "Often used for funds or data whose separation matters. Mixing does not necessarily imply integration into a coherent whole.",
+    "example": "We should not commingle customer data with the synthetic records in that test environment.",
+    "date": "2026-12-03",
+    "tags": [
+      "data",
+      "governance"
+    ]
+  },
+  {
+    "word": "stultify",
+    "pronunciation": "STUL-tuh-fy",
+    "ipa": "ˈstʌltəˌfaɪ",
+    "soundsLike": "STUL rhymes with dull, with an initial st; tuh as at the start of today; fy sounds like fie.",
+    "partOfSpeech": "verb",
+    "definition": "To make ineffective or inhibit development, initiative, or expression.",
+    "origin": "From Latin stultus, foolish, and -ficare, to make.",
+    "nuance": "More than boring: a stultifying process actively deadens initiative or limits growth. It can also mean making someone appear foolish.",
+    "example": "Requiring three approvals for every small experiment will stultify the team.",
+    "date": "2026-12-03",
+    "tags": [
+      "leadership",
+      "process"
+    ]
+  },
+  {
+    "word": "antipodal",
+    "pronunciation": "an-TIP-uh-dul",
+    "ipa": "ænˈtɪpədəl",
+    "soundsLike": "An as in an apple; TIP as in tip; uh as at the start of about; dul sounds like dull.",
+    "partOfSpeech": "adjective",
+    "definition": "Situated on opposite sides of the earth; figuratively, diametrically opposed.",
+    "origin": "From Greek antipodes, those with feet opposite, from anti-, opposite, and pous, foot.",
+    "nuance": "Stronger than different: figurative use suggests opposite poles. In geographical use, antipodal points lie directly opposite each other through the earth.",
+    "example": "Their views on remote work are antipodal, so I doubt a new attendance policy will satisfy both.",
+    "date": "2026-12-03",
+    "tags": [
+      "analysis",
+      "geography"
+    ]
+  },
+  {
+    "word": "mellifluous",
+    "pronunciation": "muh-LIF-loo-us",
+    "ipa": "məˈlɪfluəs",
+    "soundsLike": "Muh as at the start of melodic; LIF rhymes with if, with an initial l; loo as in loop; us as at the end of famous.",
+    "partOfSpeech": "adjective",
+    "definition": "Sweet, smooth, and pleasing to hear.",
+    "origin": "From Latin mellifluus, flowing with honey, from mel, honey, and fluere, to flow.",
+    "nuance": "Usually describes a voice, music, or flowing speech. It praises the sound, not necessarily the substance or sincerity.",
+    "example": "That singer has a mellifluous voice, even when the lyrics are pretty bleak.",
+    "date": "2026-12-03",
+    "tags": [
+      "music",
+      "description"
+    ]
   }
 ]
