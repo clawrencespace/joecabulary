@@ -12000,5 +12000,69 @@
       "music",
       "description"
     ]
+  },
+  {
+    "word": "avow",
+    "pronunciation": "uh-VOW",
+    "ipa": "əˈvaʊ",
+    "soundsLike": "Uh as at the start of about; VOW sounds exactly like vow.",
+    "partOfSpeech": "verb",
+    "definition": "To declare or acknowledge openly and firmly.",
+    "origin": "From Old French avouer, to acknowledge or claim, ultimately from Latin advocare, to call upon.",
+    "nuance": "An avowed position is openly acknowledged, not necessarily proven or admirable. Unlike disavow, avow means to own the position rather than reject it.",
+    "example": "I will happily avow a preference for boring infrastructure if it keeps the team focused on the product.",
+    "date": "2026-12-04",
+    "tags": [
+      "rhetoric",
+      "leadership"
+    ]
+  },
+  {
+    "word": "precommitment",
+    "pronunciation": "pree-kuh-MIT-munt",
+    "ipa": "ˌpriːkəˈmɪtmənt",
+    "soundsLike": "Pree sounds like free with a p instead of f; kuh as in collect; MIT as in mitten; munt as at the end of commitment.",
+    "partOfSpeech": "noun",
+    "definition": "A decision made in advance that constrains later choices.",
+    "origin": "From pre-, before, and commitment; commit comes from Latin committere, to entrust or join.",
+    "nuance": "In decision theory, more than an early promise: it changes future incentives or available options to resist temptation or opportunism.",
+    "example": "Setting the rollback threshold before launch gives us a precommitment we can follow when everyone is tired.",
+    "date": "2026-12-04",
+    "tags": [
+      "decision-making",
+      "strategy"
+    ]
+  },
+  {
+    "word": "captious",
+    "pronunciation": "KAP-shus",
+    "ipa": "ˈkæpʃəs",
+    "soundsLike": "KAP sounds like cap; shus sounds like the ending of cautious.",
+    "partOfSpeech": "adjective",
+    "definition": "Inclined to find fault or raise petty, often unfair objections.",
+    "origin": "From Latin captiosus, tricky or sophistical, from captio, a catching or verbal trap.",
+    "nuance": "Not a synonym for rigorous or skeptical: it criticizes the faultfinding as unreasonable or focused on trivialities. Distinct from capricious, meaning unpredictably changeable.",
+    "example": "The review turned captious when we spent twenty minutes debating a label nobody had misunderstood.",
+    "date": "2026-12-04",
+    "tags": [
+      "criticism",
+      "communication"
+    ]
+  },
+  {
+    "word": "numinous",
+    "pronunciation": "NOO-muh-nus",
+    "ipa": "ˈnuːmənəs",
+    "soundsLike": "NOO sounds like new in typical American speech; muh as at the start of mother; nus as at the end of ominous.",
+    "partOfSpeech": "adjective",
+    "definition": "Evoking a sense of sacred mystery, spiritual presence, or profound awe.",
+    "origin": "From Latin numen, divine power or presence, originally a nod signaling divine will.",
+    "nuance": "Stronger and more spiritually charged than beautiful or impressive. It can describe a nonreligious experience, but retains a suggestion of something beyond ordinary understanding.",
+    "example": "There is something numinous about hearing that choir in a nearly empty cathedral.",
+    "date": "2026-12-04",
+    "tags": [
+      "culture",
+      "experience"
+    ]
   }
 ]
