@@ -12064,5 +12064,69 @@
       "culture",
       "experience"
     ]
+  },
+  {
+    "word": "satisficing",
+    "pronunciation": "SAT-is-fy-sing",
+    "ipa": "ˈsætɪsˌfaɪsɪŋ",
+    "soundsLike": "SAT as in sat; is as in hiss without the h; fy rhymes with eye; sing as in sing.",
+    "partOfSpeech": "noun",
+    "definition": "Choosing an option that meets an acceptable threshold rather than searching for the best possible one.",
+    "origin": "Coined by Herbert Simon from satisfy and suffice to describe decision-making under practical limits.",
+    "nuance": "Not simply settling carelessly: satisficing uses an acceptance threshold and a stopping rule. Contrast optimizing, which seeks the best option.",
+    "example": "For an internal scheduling tool, satisficing makes more sense than spending another month comparing vendors.",
+    "date": "2026-12-05",
+    "tags": [
+      "decision-making",
+      "strategy"
+    ]
+  },
+  {
+    "word": "countermand",
+    "pronunciation": "kown-ter-MAND",
+    "ipa": "ˌkaʊntɚˈmænd",
+    "soundsLike": "Kown rhymes with down; ter sounds like the end of butter; MAND rhymes with sand.",
+    "partOfSpeech": "verb",
+    "definition": "To revoke or override an earlier order or instruction.",
+    "origin": "From Old French contremander, from contre-, against, and mander, to order, ultimately Latin mandare.",
+    "nuance": "Usually involves authority to cancel an instruction, not merely disagreement with it. A rebuttal challenges a claim; a countermand changes what must be done.",
+    "example": "If we need to countermand the deployment freeze, I want the exception documented before anyone pushes.",
+    "date": "2026-12-05",
+    "tags": [
+      "leadership",
+      "operations"
+    ]
+  },
+  {
+    "word": "incongruous",
+    "pronunciation": "in-KONG-groo-us",
+    "ipa": "ɪnˈkɑŋɡruəs",
+    "soundsLike": "In as in pin without the p; KONG as in King Kong; groo as in grew; us as in focus.",
+    "partOfSpeech": "adjective",
+    "definition": "Out of place or inconsistent with the surrounding context or expectations.",
+    "origin": "From Latin incongruus, unsuitable, combining in-, not, with congruus, agreeing or fitting.",
+    "nuance": "Describes a mismatch, not necessarily a logical contradiction or an error. An incongruous detail can be deliberately funny or artistically effective.",
+    "example": "That cheerful success animation feels incongruous on a screen telling someone their payment failed.",
+    "date": "2026-12-05",
+    "tags": [
+      "design",
+      "analysis"
+    ]
+  },
+  {
+    "word": "plangent",
+    "pronunciation": "PLAN-junt",
+    "ipa": "ˈplændʒənt",
+    "soundsLike": "PLAN as in plan; junt sounds like the end of agent.",
+    "partOfSpeech": "adjective",
+    "definition": "Resonant and often mournful, especially of a sound or voice.",
+    "origin": "From Latin plangere, to strike or beat the breast in mourning.",
+    "nuance": "More specific than loud or sad: it suggests a ringing, expressive sound, often with a lamenting quality. Best used for something audibly resonant.",
+    "example": "That plangent guitar line gives the whole track a sense of loss without making it feel sentimental.",
+    "date": "2026-12-05",
+    "tags": [
+      "music",
+      "culture"
+    ]
   }
 ]
