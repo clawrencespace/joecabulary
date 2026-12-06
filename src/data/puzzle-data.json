@@ -1845,5 +1845,70 @@
         "direction": "across"
       }
     ]
+  },
+  {
+    "slug": "sunday-2026-12-06",
+    "title": "Convivial Effects",
+    "eyebrow": "Sunday No. 024 · Live",
+    "date": "December 6, 2026",
+    "size": 15,
+    "entries": [
+      {
+        "number": 1,
+        "answer": "MELLIFLUOUS",
+        "clue": "Sweet, smooth, and pleasing to hear",
+        "row": 0,
+        "col": 2,
+        "direction": "down"
+      },
+      {
+        "number": 2,
+        "answer": "PRECOMMITMENT",
+        "clue": "A decision made in advance that constrains later choices",
+        "row": 0,
+        "col": 9,
+        "direction": "down"
+      },
+      {
+        "number": 3,
+        "answer": "CONVIVIAL",
+        "clue": "Friendly, lively, and enjoyable, especially in social company",
+        "row": 0,
+        "col": 11,
+        "direction": "down"
+      },
+      {
+        "number": 4,
+        "answer": "DILETTANTE",
+        "clue": "Someone with a superficial rather than serious or sustained engagement in an activity or field",
+        "row": 2,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "number": 5,
+        "answer": "SUPERORDINATE",
+        "clue": "Higher in a hierarchy, or more inclusive than a subordinate category",
+        "row": 7,
+        "col": 1,
+        "direction": "across"
+      },
+      {
+        "number": 6,
+        "answer": "COUNTERMAND",
+        "clue": "To revoke or override an earlier order or instruction",
+        "row": 10,
+        "col": 4,
+        "direction": "across"
+      },
+      {
+        "number": 7,
+        "answer": "PRESUMPTION",
+        "clue": "An assumption accepted provisionally until contrary evidence appears",
+        "row": 12,
+        "col": 2,
+        "direction": "across"
+      }
+    ]
   }
 ]

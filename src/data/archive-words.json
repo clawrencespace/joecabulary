@@ -12128,5 +12128,69 @@
       "music",
       "culture"
     ]
+  },
+  {
+    "word": "devolve",
+    "pronunciation": "dih-VAHLV",
+    "ipa": "dɪˈvɑlv",
+    "soundsLike": "Dih as in dismiss; VAHLV rhymes with solve.",
+    "partOfSpeech": "verb",
+    "definition": "To transfer power or responsibility to a lower level; also, to deteriorate into a worse state.",
+    "origin": "From Latin devolvere, to roll down, from de-, down, and volvere, to roll.",
+    "nuance": "Devolve authority to a team, but devolve into chaos. The transfer sense need not imply deterioration.",
+    "example": "We should devolve routine release decisions to the teams that own the services.",
+    "date": "2026-12-06",
+    "tags": [
+      "leadership",
+      "governance"
+    ]
+  },
+  {
+    "word": "recuse",
+    "pronunciation": "rih-KYOOZ",
+    "ipa": "ɹɪˈkjuz",
+    "soundsLike": "Rih as at the start of remit; KYOOZ sounds like cues.",
+    "partOfSpeech": "verb",
+    "definition": "To withdraw from a decision or proceeding because of a conflict of interest or possible bias.",
+    "origin": "From Latin recusare, to refuse or object, through French recuser.",
+    "nuance": "Usually reflexive: recuse yourself. More specific than opting out because you are busy or disagree with the outcome.",
+    "example": "I should recuse myself from the vendor decision because a close friend runs one of the companies.",
+    "date": "2026-12-06",
+    "tags": [
+      "ethics",
+      "decision-making"
+    ]
+  },
+  {
+    "word": "superordinate",
+    "pronunciation": "soo-PER-or-duh-nut",
+    "ipa": "suˈpɛɹˌɔɹdənət",
+    "soundsLike": "Soo sounds like sue; PER as in person; or as in order; duh as in the; nut as at the end of alternate, the adjective.",
+    "partOfSpeech": "adjective",
+    "definition": "Higher in a hierarchy, or more inclusive than a subordinate category.",
+    "origin": "From super-, above, and Latin ordinare, to arrange or put in order.",
+    "nuance": "Describes rank or conceptual inclusion, not greater quality. A superordinate goal can unite groups with different immediate priorities.",
+    "example": "Reliable checkout is the superordinate goal; each team can choose its own implementation.",
+    "date": "2026-12-06",
+    "tags": [
+      "strategy",
+      "systems"
+    ]
+  },
+  {
+    "word": "droll",
+    "pronunciation": "DROHL",
+    "ipa": "dɹoʊl",
+    "soundsLike": "Rhymes with roll and starts with the dr sound in dream.",
+    "partOfSpeech": "adjective",
+    "definition": "Amusing in an odd, understated, or quietly quirky way.",
+    "origin": "From French drole, a comical fellow, associated with a word for a small imp or goblin.",
+    "nuance": "Not drab or dull, despite the sound. Droll humor often lands through an unusual observation and a straight-faced delivery.",
+    "example": "Her droll description of the migration made a pretty dry postmortem surprisingly entertaining.",
+    "date": "2026-12-06",
+    "tags": [
+      "humor",
+      "culture"
+    ]
   }
 ]
