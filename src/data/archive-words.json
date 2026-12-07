@@ -12192,5 +12192,69 @@
       "humor",
       "culture"
     ]
+  },
+  {
+    "word": "approbation",
+    "pronunciation": "ap-ruh-BAY-shuhn",
+    "ipa": "ˌæpɹəˈbeɪʃən",
+    "soundsLike": "Ap as in apple, ruh as in around, BAY as in bay, and shuhn as in nation.",
+    "partOfSpeech": "noun",
+    "definition": "Approval or favorable judgment, especially when expressed publicly.",
+    "origin": "From Latin approbatio, approval, from approbare, to approve or regard as good.",
+    "nuance": "More formal than approval and often implies esteem. Not the same as authorization: public praise does not necessarily grant permission.",
+    "example": "The demo earned plenty of approbation, but we still need funding for the rollout.",
+    "date": "2026-12-07",
+    "tags": [
+      "leadership",
+      "rhetoric"
+    ]
+  },
+  {
+    "word": "denigrate",
+    "pronunciation": "DEN-ih-grayt",
+    "ipa": "ˈdɛnɪˌɡɹeɪt",
+    "soundsLike": "DEN as in den, ih as in sit, and grayt as in great.",
+    "partOfSpeech": "verb",
+    "definition": "To disparage someone or something or unfairly diminish its worth.",
+    "origin": "From Latin denigrare, to blacken, from de-, intensifying, and niger, black.",
+    "nuance": "Stronger than criticize: it suggests belittling or attacking a reputation, often unfairly. Specific criticism need not denigrate the people involved.",
+    "example": "We can explain why we replaced the system without denigrating the team that built it.",
+    "date": "2026-12-07",
+    "tags": [
+      "communication",
+      "leadership"
+    ]
+  },
+  {
+    "word": "ordinal",
+    "pronunciation": "OR-duh-nuhl",
+    "ipa": "ˈɔɹdənəl",
+    "soundsLike": "OR as in order, duh as in the unstressed middle of suddenly, and nuhl as at the end of final.",
+    "partOfSpeech": "adjective",
+    "definition": "Expressing rank or position in an ordered sequence rather than an amount.",
+    "origin": "From Latin ordinalis, relating to order, from ordo, a row or arrangement.",
+    "nuance": "Ordinal data establish order, not equal distances between ranks. A five-point rating does not by itself prove that the gap from one to two equals the gap from four to five.",
+    "example": "Those survey scores are ordinal, so I would be careful about treating a one-point change as a fixed amount of improvement.",
+    "date": "2026-12-07",
+    "tags": [
+      "analysis",
+      "measurement"
+    ]
+  },
+  {
+    "word": "serendipity",
+    "pronunciation": "seh-ruhn-DIP-ih-tee",
+    "ipa": "ˌsɛɹənˈdɪpɪti",
+    "soundsLike": "Seh as in set, ruhn as in the unstressed ending of heron, DIP as in dip, ih as in sit, and tee as in tea.",
+    "partOfSpeech": "noun",
+    "definition": "The occurrence or discovery of something valuable through an unplanned, fortunate encounter.",
+    "origin": "Coined by Horace Walpole in 1754 from The Three Princes of Serendip, whose heroes made fortunate discoveries; Serendip was a name for Sri Lanka.",
+    "nuance": "More specific than good luck: usually an unexpected beneficial discovery or connection. Preparation can help you recognize it, but a fully planned outcome is not serendipity.",
+    "example": "Finding that band while we were looking for somewhere to eat was pure serendipity.",
+    "date": "2026-12-07",
+    "tags": [
+      "discovery",
+      "culture"
+    ]
   }
 ]
