@@ -12256,5 +12256,69 @@
       "discovery",
       "culture"
     ]
+  },
+  {
+    "word": "undergird",
+    "pronunciation": "un-der-GURD",
+    "ipa": "ˌʌndɚˈɡɝd",
+    "soundsLike": "Un as in undo, der as at the end of ladder, and GURD rhymes with bird.",
+    "partOfSpeech": "verb",
+    "definition": "To provide a firm foundation or underlying support for something.",
+    "origin": "From under and gird, to encircle or secure; originally used of supporting something from below.",
+    "nuance": "Names foundational support, not merely a helpful addition. Evidence can undergird a claim without conclusively proving it.",
+    "example": "Reliable identity resolution undergirds almost everything we want to build next.",
+    "date": "2026-12-08",
+    "tags": [
+      "strategy",
+      "engineering"
+    ]
+  },
+  {
+    "word": "equivariance",
+    "pronunciation": "ee-kwee-VAIR-ee-uhns",
+    "ipa": "ˌikwɪˈvɛɹiəns",
+    "soundsLike": "Ee as in see, kwee as in queen without the final n, VAIR rhymes with care, and ee-uhns as at the end of variance.",
+    "partOfSpeech": "noun",
+    "definition": "The property of changing in a corresponding, predictable way when the input is transformed.",
+    "origin": "Combines equi-, equal, from Latin aequus, with variance, from Latin variare, to change.",
+    "nuance": "Unlike invariance, which leaves the output unchanged, equivariance makes the output transform correspondingly: shifting an image shifts the detected object locations.",
+    "example": "For object detection, we want equivariance to image shifts, not identical coordinates regardless of where the object moves.",
+    "date": "2026-12-08",
+    "tags": [
+      "AI",
+      "analysis"
+    ]
+  },
+  {
+    "word": "invective",
+    "pronunciation": "in-VEK-tiv",
+    "ipa": "ɪnˈvɛktɪv",
+    "soundsLike": "In as in pin, VEK rhymes with deck, and tiv as at the end of active.",
+    "partOfSpeech": "noun",
+    "definition": "Abusive or vehemently insulting language directed at someone or something.",
+    "origin": "From Latin invectiva oratio, an attacking speech, related to invehi, to assail or carry oneself against.",
+    "nuance": "Stronger than blunt criticism or sarcasm; it describes verbal attack, not a reasoned rebuttal. Usually treated as a mass noun.",
+    "example": "The thread had plenty of invective, but nobody actually addressed the benchmark results.",
+    "date": "2026-12-08",
+    "tags": [
+      "rhetoric",
+      "culture"
+    ]
+  },
+  {
+    "word": "winsome",
+    "pronunciation": "WIN-suhm",
+    "ipa": "ˈwɪnsəm",
+    "soundsLike": "WIN as in win, and suhm as in some.",
+    "partOfSpeech": "adjective",
+    "definition": "Appealing in a pleasantly charming, often unassuming way.",
+    "origin": "From Old English wynsum, pleasant or joyful, from wynn, joy, plus -sum, an adjective-forming suffix.",
+    "nuance": "Suggests an easy, endearing charm rather than glamour or forceful charisma. It does not mean likely to win.",
+    "example": "The opener had a winsome stage presence that made the whole room root for them.",
+    "date": "2026-12-08",
+    "tags": [
+      "music",
+      "character"
+    ]
   }
 ]
