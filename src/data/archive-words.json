@@ -12320,5 +12320,69 @@
       "music",
       "character"
     ]
+  },
+  {
+    "word": "incentive-compatible",
+    "pronunciation": "in-SEN-tiv kuhm-PAT-uh-buhl",
+    "ipa": "ɪnˈsɛntɪv kəmˈpætəbəl",
+    "soundsLike": "Incentive sounds like in-SEN-tiv; compatible starts like come, then PAT, and ends like the end of comfortable.",
+    "partOfSpeech": "adjective",
+    "definition": "Designed so that acting in one’s own interest also supports the intended outcome.",
+    "origin": "Combines incentive, from Latin incentivum, an inducement, with compatible, from Medieval Latin compatibilis, able to coexist.",
+    "nuance": "In mechanism design, specifically means the desired behavior is individually optimal under the stated assumptions; merely offering a reward does not establish this.",
+    "example": "Is this compensation plan actually incentive-compatible, or are we rewarding teams for shifting costs onto each other?",
+    "date": "2026-12-09",
+    "tags": [
+      "economics",
+      "leadership"
+    ]
+  },
+  {
+    "word": "foreclose",
+    "pronunciation": "for-KLOHZ",
+    "ipa": "fɔrˈkloʊz",
+    "soundsLike": "For as in before, followed by close as in close the door, with a z sound.",
+    "partOfSpeech": "verb",
+    "definition": "To rule out or prevent an option or possibility in advance.",
+    "origin": "From Old French forclore, to shut out, from fors, outside, and clore, to close.",
+    "nuance": "Beyond its mortgage sense, it implies shutting off an option, not simply making it less attractive. Do not confuse it with disclose or predict.",
+    "example": "Let’s not let this quarter’s vendor contract foreclose a migration next year.",
+    "date": "2026-12-09",
+    "tags": [
+      "strategy",
+      "negotiation"
+    ]
+  },
+  {
+    "word": "pejorative",
+    "pronunciation": "pih-JOR-uh-tiv",
+    "ipa": "pɪˈdʒɔrətɪv",
+    "soundsLike": "Pih as at the start of permission, JOR like George without the final j sound, and uh-tiv as at the end of comparative.",
+    "partOfSpeech": "adjective",
+    "definition": "Expressing disapproval or a disparaging judgment.",
+    "origin": "From Latin pejorare, to make worse, from pejor, worse.",
+    "nuance": "Describes the negative coloring of a word or expression, not simply a statement that reports something bad. Also a noun for a disparaging term.",
+    "example": "Calling every unfamiliar architecture “overengineered” turns a useful criticism into a pejorative label.",
+    "date": "2026-12-09",
+    "tags": [
+      "rhetoric",
+      "communication"
+    ]
+  },
+  {
+    "word": "avuncular",
+    "pronunciation": "uh-VUNG-kyuh-ler",
+    "ipa": "əˈvʌŋkjəlɚ",
+    "soundsLike": "Uh as in about, VUNG rhymes with young, kyuh starts like cute, and ler ends like regular.",
+    "partOfSpeech": "adjective",
+    "definition": "Warm, friendly, and reassuring in the manner of a kindly uncle.",
+    "origin": "From Latin avunculus, a maternal uncle, a diminutive related to avus, grandfather.",
+    "nuance": "Usually describes an older man’s manner; suggests genial familiarity, sometimes with a mildly patronizing edge, rather than formal authority.",
+    "example": "The host had an avuncular style that made even the tense interviews feel relaxed.",
+    "date": "2026-12-09",
+    "tags": [
+      "culture",
+      "character"
+    ]
   }
 ]
