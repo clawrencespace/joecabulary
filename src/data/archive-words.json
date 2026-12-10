@@ -12384,5 +12384,69 @@
       "culture",
       "character"
     ]
+  },
+  {
+    "word": "identifiability",
+    "pronunciation": "eye-den-tuh-fye-uh-BIL-uh-tee",
+    "ipa": "aɪˌdɛntəfaɪəˈbɪləti",
+    "soundsLike": "Starts like identify; BIL sounds like bill, and the ending sounds like ability.",
+    "partOfSpeech": "noun",
+    "definition": "The extent to which a model’s underlying parameters can be uniquely determined from the available observations.",
+    "origin": "From identify, ultimately Latin idem, the same, plus the capacity suffix -ability.",
+    "nuance": "A model can predict well without identifiable parameters: different explanations may fit the same data. Not the same as statistical significance or ease of recognizing someone.",
+    "example": "Before we interpret those coefficients, do we actually have identifiability, or could several parameter combinations explain the same results?",
+    "date": "2026-12-10",
+    "tags": [
+      "statistics",
+      "analysis"
+    ]
+  },
+  {
+    "word": "interdict",
+    "pronunciation": "in-ter-DIKT",
+    "ipa": "ˌɪntɚˈdɪkt",
+    "soundsLike": "In as in inside, ter as in winter, and DIKT as in dictate.",
+    "partOfSpeech": "verb",
+    "definition": "To prohibit authoritatively, or intercept and prevent something from reaching its destination.",
+    "origin": "From Latin interdicere, to forbid, combining inter, between, and dicere, to say.",
+    "nuance": "Stronger and more formal than discourage. In security and military usage, often means disrupting movement or supply rather than merely issuing a ban; the noun stresses the first syllable.",
+    "example": "The goal is to interdict stolen credentials before attackers can use them against customer accounts.",
+    "date": "2026-12-10",
+    "tags": [
+      "security",
+      "policy"
+    ]
+  },
+  {
+    "word": "allusive",
+    "pronunciation": "uh-LOO-siv",
+    "ipa": "əˈlusɪv",
+    "soundsLike": "Uh as in about, LOO as in loop without the p, and siv as at the end of massive.",
+    "partOfSpeech": "adjective",
+    "definition": "Suggesting something through indirect references rather than explicit description.",
+    "origin": "From Latin alludere, to play with or refer to indirectly, from ad, toward, and ludere, to play.",
+    "nuance": "Not elusive, meaning hard to catch or define, or illusive, meaning deceptive. An allusive passage relies on references the audience can recognize.",
+    "example": "The lyrics are allusive enough that I keep catching references I missed on the first listen.",
+    "date": "2026-12-10",
+    "tags": [
+      "culture",
+      "language"
+    ]
+  },
+  {
+    "word": "salubrious",
+    "pronunciation": "suh-LOO-bree-us",
+    "ipa": "səˈlubriəs",
+    "soundsLike": "Suh as at the start of support, LOO as in loop without the p, bree like breeze without the z, then us.",
+    "partOfSpeech": "adjective",
+    "definition": "Conducive to physical health or well-being.",
+    "origin": "From Latin salubris, healthful, related to salus, health or welfare.",
+    "nuance": "Usually describes surroundings, climate, or living conditions. Salutary is broader: beneficial or corrective, even when the experience is unpleasant.",
+    "example": "A walk by the water is a more salubrious lunch break than another hour at my desk.",
+    "date": "2026-12-10",
+    "tags": [
+      "well-being",
+      "environment"
+    ]
   }
 ]
