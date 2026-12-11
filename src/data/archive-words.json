@@ -12448,5 +12448,69 @@
       "well-being",
       "environment"
     ]
+  },
+  {
+    "word": "expound",
+    "pronunciation": "ik-SPOWND",
+    "ipa": "ɪkˈspaʊnd",
+    "soundsLike": "Ik as in the start of explain; SPOWND rhymes with sound, with a p after the s.",
+    "partOfSpeech": "verb",
+    "definition": "To explain an idea or argument systematically and in detail.",
+    "origin": "From Latin exponere, to set forth, from ex, out, and ponere, to place.",
+    "nuance": "You expound a theory or expound on a topic. Unlike propound, it means explaining an idea, not merely putting it forward.",
+    "example": "Can you expound on why that architecture makes the migration easier?",
+    "date": "2026-12-11",
+    "tags": [
+      "communication",
+      "reasoning"
+    ]
+  },
+  {
+    "word": "deontological",
+    "pronunciation": "dee-on-tuh-LAH-jih-kuhl",
+    "ipa": "ˌdiɑntəˈlɑdʒɪkəl",
+    "soundsLike": "Dee like the letter D, on like on, tuh as in today; LAH as in lodge without the final sound, jih as in logic, and kuhl as in practical.",
+    "partOfSpeech": "adjective",
+    "definition": "Judging actions by duties or moral rules rather than solely by their consequences.",
+    "origin": "From Greek deon, that which is binding or required, plus -logy, study.",
+    "nuance": "Contrasts with consequentialist reasoning. It does not mean ignoring consequences altogether, nor does every preference for a rule constitute a moral duty.",
+    "example": "The deontological case for protecting customer privacy holds even when selling the data would be profitable.",
+    "date": "2026-12-11",
+    "tags": [
+      "ethics",
+      "leadership"
+    ]
+  },
+  {
+    "word": "solvent",
+    "pronunciation": "SAHL-vuhnt",
+    "ipa": "ˈsɑlvənt",
+    "soundsLike": "SAHL rhymes with doll in General American English; vuhnt sounds like the end of relevant.",
+    "partOfSpeech": "adjective",
+    "definition": "Able to meet financial obligations.",
+    "origin": "From Latin solvere, to loosen, release, or pay a debt; the chemical noun shares the root through the sense of dissolving.",
+    "nuance": "Solvency concerns overall financial capacity; liquidity concerns ready access to cash. A business can be solvent yet unable to cover an immediate payment without selling assets.",
+    "example": "The company is solvent, but that does not mean we have the cash to fund every project this quarter.",
+    "date": "2026-12-11",
+    "tags": [
+      "finance",
+      "strategy"
+    ]
+  },
+  {
+    "word": "sagacious",
+    "pronunciation": "suh-GAY-shus",
+    "ipa": "səˈɡeɪʃəs",
+    "soundsLike": "Suh as in support, GAY rhymes with day, and shus sounds like the end of gracious.",
+    "partOfSpeech": "adjective",
+    "definition": "Showing keen practical judgment and discernment.",
+    "origin": "From Latin sagax, keen-scented or perceptive, related to sagire, to perceive keenly.",
+    "nuance": "Emphasizes wise assessment, not just intelligence or accumulated knowledge. Somewhat elevated; most natural when describing an especially well-judged choice.",
+    "example": "Keeping the old system available through the launch turned out to be a sagacious decision.",
+    "date": "2026-12-11",
+    "tags": [
+      "judgment",
+      "leadership"
+    ]
   }
 ]
