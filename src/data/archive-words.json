@@ -12512,5 +12512,69 @@
       "judgment",
       "leadership"
     ]
+  },
+  {
+    "word": "dichotomy",
+    "pronunciation": "dy-KAH-tuh-mee",
+    "ipa": "daɪˈkɑtəmi",
+    "soundsLike": "Dy rhymes with eye; KAH sounds like cot without the t; tuh like the start of today; mee like me.",
+    "partOfSpeech": "noun",
+    "definition": "A division into two sharply contrasting groups or alternatives.",
+    "origin": "From Greek dikhotomia, a cutting in two, from dikha, in two, and tome, a cutting.",
+    "nuance": "A false dichotomy presents two options as exhaustive when other possibilities exist. Not every difference or trade-off is a dichotomy.",
+    "example": "The choice between shipping quickly and maintaining quality is a false dichotomy if we can reduce the scope.",
+    "date": "2026-12-12",
+    "tags": [
+      "reasoning",
+      "strategy"
+    ]
+  },
+  {
+    "word": "entrain",
+    "pronunciation": "en-TRAYN",
+    "ipa": "ɛnˈtreɪn",
+    "soundsLike": "En as in enter, followed by train.",
+    "partOfSpeech": "verb",
+    "definition": "To bring a rhythm or process into synchronization with another.",
+    "origin": "From French entraîner, to draw along, from en- and traîner, to drag.",
+    "nuance": "In physiology and dynamical systems, entrainment means coupled timing, not merely influence. A separate engineering sense means carrying particles or fluid along in a flow.",
+    "example": "A strong drummer can entrain the whole band to a slightly different pulse without anyone calling it out.",
+    "date": "2026-12-12",
+    "tags": [
+      "systems",
+      "music"
+    ]
+  },
+  {
+    "word": "illusory",
+    "pronunciation": "ih-LOO-suh-ree",
+    "ipa": "ɪˈlusəri",
+    "soundsLike": "Ih as in it; LOO like loop without the p; suh like the start of support; ree like reef without the f.",
+    "partOfSpeech": "adjective",
+    "definition": "Based on an illusion; seeming real or substantial but not actually so.",
+    "origin": "From Late Latin illusorius, deceptive, ultimately from illudere, to mock or play with.",
+    "nuance": "Stronger than uncertain or overstated: it suggests the apparent benefit or condition is not real. Distinguish allusive, which means indirectly referential, and elusive, which means hard to grasp.",
+    "example": "The latency improvement is illusory if we just moved the waiting time to the next screen.",
+    "date": "2026-12-12",
+    "tags": [
+      "analysis",
+      "technology"
+    ]
+  },
+  {
+    "word": "rubato",
+    "pronunciation": "roo-BAH-toh",
+    "ipa": "ruˈbɑtoʊ",
+    "soundsLike": "Roo like rue; BAH like the first syllable of bottle; toh rhymes with go.",
+    "partOfSpeech": "noun",
+    "definition": "Expressive flexibility in musical timing, with notes or phrases subtly hurried or delayed.",
+    "origin": "Italian for stolen, from tempo rubato, stolen time.",
+    "nuance": "Not simply playing slowly or losing the beat: rubato shapes a phrase by stretching and compressing time, often against an underlying steady pulse.",
+    "example": "I like the rubato in that piano intro; it gives the melody room to breathe.",
+    "date": "2026-12-12",
+    "tags": [
+      "music",
+      "culture"
+    ]
   }
 ]
