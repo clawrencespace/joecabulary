@@ -12576,5 +12576,69 @@
       "music",
       "culture"
     ]
+  },
+  {
+    "word": "aggrandize",
+    "pronunciation": "uh-GRAN-dyze",
+    "ipa": "əˈɡrændaɪz",
+    "soundsLike": "Uh as in about; GRAN rhymes with pan and starts like grand; dyze rhymes with eyes.",
+    "partOfSpeech": "verb",
+    "definition": "To increase the power, status, or importance of someone or something.",
+    "origin": "From French agrandir, to enlarge, ultimately from Latin grandis, great.",
+    "nuance": "Often implies inflated importance or self-serving advancement, especially in self-aggrandizement. It is not a neutral synonym for improving something.",
+    "example": "The launch announcement should explain the customer benefit, not aggrandize our leadership team.",
+    "date": "2026-12-13",
+    "tags": [
+      "leadership",
+      "rhetoric"
+    ]
+  },
+  {
+    "word": "antifragile",
+    "pronunciation": "an-tee-FRAJ-uhl",
+    "ipa": "ˌæntiˈfrædʒəl",
+    "soundsLike": "An like an; tee like tea; FRAJ starts like fragment but ends with the j in jam; uhl like the end of local.",
+    "partOfSpeech": "adjective",
+    "definition": "Becoming stronger or more capable in response to stress, volatility, or disorder.",
+    "origin": "Anti-, against, plus fragile; popularized as a technical concept by Nassim Nicholas Taleb in his 2012 book Antifragile.",
+    "nuance": "Resilient systems recover and robust systems withstand; antifragile systems benefit from some stressors. Not a claim that unlimited stress is beneficial.",
+    "example": "The process is antifragile only if each incident actually improves how we operate, not just our ability to recover.",
+    "date": "2026-12-13",
+    "tags": [
+      "systems",
+      "strategy"
+    ]
+  },
+  {
+    "word": "litotes",
+    "pronunciation": "LY-tuh-teez",
+    "ipa": "ˈlaɪtəˌtiz",
+    "soundsLike": "LY like lie; tuh like the start of today; teez like tease.",
+    "partOfSpeech": "noun",
+    "definition": "Understatement that affirms something by denying its opposite.",
+    "origin": "From Greek litotes, plainness or simplicity, from litos, plain or simple.",
+    "nuance": "Not bad and no small feat are standard examples. Not all understatement is litotes: the negation of an opposite is the defining device.",
+    "example": "Calling that migration no small feat is litotes; it took six months and three teams.",
+    "date": "2026-12-13",
+    "tags": [
+      "rhetoric",
+      "writing"
+    ]
+  },
+  {
+    "word": "avidity",
+    "pronunciation": "uh-VID-uh-tee",
+    "ipa": "əˈvɪdəti",
+    "soundsLike": "Uh as in about; VID like the start of video; uh again; tee like tea.",
+    "partOfSpeech": "noun",
+    "definition": "Intense eagerness or enthusiasm for something.",
+    "origin": "From Latin aviditas, eagerness or greed, from avidus, eager or hungry.",
+    "nuance": "Stronger and more appetite-like than ordinary interest; it can suggest enthusiasm or greed depending on context. In immunology it has a separate technical sense of overall binding strength.",
+    "example": "His avidity for new gear is impressive; I wish he brought the same energy to finishing a song.",
+    "date": "2026-12-13",
+    "tags": [
+      "behavior",
+      "culture"
+    ]
   }
 ]

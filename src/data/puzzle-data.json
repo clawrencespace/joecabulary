@@ -1910,5 +1910,86 @@
         "direction": "across"
       }
     ]
+  },
+  {
+    "slug": "sunday-2026-12-13",
+    "title": "Foreclose Effects",
+    "eyebrow": "Sunday No. 025 · Live",
+    "date": "December 13, 2026",
+    "size": 15,
+    "entries": [
+      {
+        "number": 1,
+        "answer": "SERENDIPITY",
+        "clue": "The occurrence or discovery of something valuable through an unplanned, fortunate encounter",
+        "row": 1,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "number": 2,
+        "answer": "DEONTOLOGICAL",
+        "clue": "Judging actions by duties or moral rules rather than solely by their consequences",
+        "row": 1,
+        "col": 11,
+        "direction": "down"
+      },
+      {
+        "number": 3,
+        "answer": "EQUIVARIANCE",
+        "clue": "The property of changing in a corresponding, predictable way when the input is transformed",
+        "row": 2,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "number": 4,
+        "answer": "FORECLOSE",
+        "clue": "To rule out or prevent an option or possibility in advance",
+        "row": 4,
+        "col": 2,
+        "direction": "down"
+      },
+      {
+        "number": 5,
+        "answer": "APPROBATION",
+        "clue": "Approval or favorable judgment, especially when expressed publicly",
+        "row": 5,
+        "col": 4,
+        "direction": "across"
+      },
+      {
+        "number": 6,
+        "answer": "IDENTIFIABILITY",
+        "clue": "The extent to which a model’s underlying parameters can be uniquely determined from the available observations",
+        "row": 7,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "number": 7,
+        "answer": "ANTIFRAGILE",
+        "clue": "Becoming stronger or more capable in response to stress, volatility, or disorder",
+        "row": 9,
+        "col": 4,
+        "direction": "across"
+      },
+      {
+        "number": 8,
+        "answer": "INTERDICT",
+        "clue": "To prohibit authoritatively, or intercept and prevent something from reaching its destination",
+        "row": 11,
+        "col": 4,
+        "direction": "across"
+      },
+      {
+        "number": 9,
+        "answer": "AVUNCULAR",
+        "clue": "Warm, friendly, and reassuring in the manner of a kindly uncle",
+        "row": 13,
+        "col": 5,
+        "direction": "across"
+      }
+    ]
   }
 ]
