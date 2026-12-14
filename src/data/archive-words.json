@@ -12640,5 +12640,69 @@
       "behavior",
       "culture"
     ]
+  },
+  {
+    "word": "epistemology",
+    "pronunciation": "ih-pis-tuh-MAH-luh-jee",
+    "ipa": "ɪˌpɪstəˈmɑlədʒi",
+    "soundsLike": "Ih like the start of it; pis rhymes with hiss; tuh like the start of today; MAH like ma; luh like the start of love; jee like G.",
+    "partOfSpeech": "noun",
+    "definition": "The study of knowledge: its sources, justification, and limits.",
+    "origin": "From Greek episteme, knowledge, and -logia, study or discourse.",
+    "nuance": "Concerns what counts as knowing and why, not simply what someone believes. Epistemology asks how we know; ontology asks what exists.",
+    "example": "The disagreement is really about epistemology: what evidence would either of us accept as proof?",
+    "date": "2026-12-14",
+    "tags": [
+      "analysis",
+      "philosophy"
+    ]
+  },
+  {
+    "word": "actuarial",
+    "pronunciation": "ak-choo-AIR-ee-uhl",
+    "ipa": "ˌæktʃuˈɛriəl",
+    "soundsLike": "Ak like the start of actor; choo like chew; AIR like air; ee like see; uhl like the end of local.",
+    "partOfSpeech": "adjective",
+    "definition": "Relating to the statistical assessment of risk and its financial consequences.",
+    "origin": "From actuary, ultimately Latin actuarius, a record keeper; the insurance sense developed in the eighteenth century.",
+    "nuance": "More specific than data-driven or predictive: typically concerns probabilities, losses, lifetimes, or financial obligations across populations. It does not imply certainty about an individual case.",
+    "example": "That is an actuarial estimate of expected losses, not a prediction that this particular customer will default.",
+    "date": "2026-12-14",
+    "tags": [
+      "risk",
+      "finance"
+    ]
+  },
+  {
+    "word": "hortatory",
+    "pronunciation": "HOR-tuh-tor-ee",
+    "ipa": "ˈhɔrtəˌtɔri",
+    "soundsLike": "HOR like horse without the s; tuh like the start of today; tor like tore; ee like see.",
+    "partOfSpeech": "adjective",
+    "definition": "Intended to urge or encourage action.",
+    "origin": "From Latin hortari, to urge or encourage, also the source of exhort.",
+    "nuance": "Describes an urging function or tone, not a binding requirement. A hortatory statement can be inspiring, but it does not itself establish an enforceable rule.",
+    "example": "The memo is mostly hortatory; it urges better ownership without saying who is accountable for what.",
+    "date": "2026-12-14",
+    "tags": [
+      "leadership",
+      "rhetoric"
+    ]
+  },
+  {
+    "word": "connoisseur",
+    "pronunciation": "kah-nuh-SUR",
+    "ipa": "ˌkɑnəˈsɝ",
+    "soundsLike": "Kah like cot without the t; nuh like the start of nothing; SUR like sir.",
+    "partOfSpeech": "noun",
+    "definition": "Someone with cultivated knowledge and discriminating judgment in a particular field, especially the arts, food, or drink.",
+    "origin": "From an older French spelling of connaisseur, one who knows, ultimately from Latin cognoscere, to get to know.",
+    "nuance": "Implies informed discernment developed through experience, not merely enthusiasm, expensive tastes, or collecting. It can sound pretentious when self-applied.",
+    "example": "I am no jazz connoisseur, but I can hear how much space that drummer leaves for the bass.",
+    "date": "2026-12-14",
+    "tags": [
+      "culture",
+      "judgment"
+    ]
   }
 ]
