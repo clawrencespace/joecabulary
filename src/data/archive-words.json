@@ -12704,5 +12704,69 @@
       "culture",
       "judgment"
     ]
+  },
+  {
+    "word": "sequester",
+    "pronunciation": "sih-KWES-ter",
+    "ipa": "sɪˈkwɛstɚ",
+    "soundsLike": "Sih like the start of sit; KWES like quest without the final t; ter like the end of sister.",
+    "partOfSpeech": "verb",
+    "definition": "To isolate or set apart from others, often for a specific purpose.",
+    "origin": "From Latin sequestrare, to place in safekeeping, from sequester, a trustee or intermediary.",
+    "nuance": "Stronger than merely allocating: suggests separation or restricted access. In climate discussions, carbon sequestration means capture and storage, not simply avoiding emissions.",
+    "example": "We should sequester the suspicious files before anyone runs another batch job.",
+    "date": "2026-12-15",
+    "tags": [
+      "security",
+      "operations"
+    ]
+  },
+  {
+    "word": "sinecure",
+    "pronunciation": "SY-nuh-kyoor",
+    "ipa": "ˈsaɪnəˌkjʊr",
+    "soundsLike": "SY like sigh; nuh like the start of nothing; kyoor like cure.",
+    "partOfSpeech": "noun",
+    "definition": "A paid position requiring little or no work or responsibility.",
+    "origin": "From Latin sine cura, without care, originally referring to a church office without responsibility for parishioners.",
+    "nuance": "Usually critical: the point is unearned ease, not simply seniority, job security, or a role whose results are hard to measure.",
+    "example": "An advisory title should come with actual responsibilities, not become a sinecure for a former executive.",
+    "date": "2026-12-15",
+    "tags": [
+      "leadership",
+      "institutions"
+    ]
+  },
+  {
+    "word": "desuetude",
+    "pronunciation": "DES-wih-tood",
+    "ipa": "ˈdɛswɪˌtud",
+    "soundsLike": "DES like desk without the k; wih like win without the n; tood rhymes with food.",
+    "partOfSpeech": "noun",
+    "definition": "A state of disuse, especially of a practice, rule, or institution.",
+    "origin": "From Latin desuetudo, disuse, from desuescere, to become unaccustomed.",
+    "nuance": "Commonly appears in fall into desuetude. A rule can lapse into disuse without being formally repealed; whether nonenforcement affects its legal force depends on the jurisdiction.",
+    "example": "The architecture review process fell into desuetude because nobody could explain which decisions actually needed review.",
+    "date": "2026-12-15",
+    "tags": [
+      "governance",
+      "change"
+    ]
+  },
+  {
+    "word": "portmanteau",
+    "pronunciation": "port-MAN-toh",
+    "ipa": "pɔrtˈmæntoʊ",
+    "soundsLike": "Port like port; MAN like man; toh like toe.",
+    "partOfSpeech": "noun",
+    "definition": "A word formed by blending parts of two or more words and their meanings.",
+    "origin": "French porte-manteau, a case for carrying clothes; Lewis Carroll popularized the linguistic metaphor of packing two meanings into one word.",
+    "nuance": "A blend, not an acronym or just any compound: brunch combines breakfast and lunch, while bookcase joins intact words. The older luggage sense still exists.",
+    "example": "Joecabulary is a portmanteau of Joe and vocabulary, which is about the right level of ridiculous for this project.",
+    "date": "2026-12-15",
+    "tags": [
+      "language",
+      "culture"
+    ]
   }
 ]
