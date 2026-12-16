@@ -12768,5 +12768,69 @@
       "language",
       "culture"
     ]
+  },
+  {
+    "word": "complementarity",
+    "pronunciation": "kom-pluh-men-TAIR-uh-tee",
+    "ipa": "ˌkɑmpləmɛnˈtɛrəti",
+    "soundsLike": "Kom like the start of common; pluh like plus without s; men like men; TAIR like tear in paper; uh like a; tee like tea.",
+    "partOfSpeech": "noun",
+    "definition": "A relationship in which different things enhance one another by supplying what the other lacks.",
+    "origin": "From complement, via Latin complementum, something that fills up or completes.",
+    "nuance": "Not mere similarity or agreement: the value comes from differences that work together. Distinct from a compliment, an expression of praise.",
+    "example": "The complementarity between her product judgment and his systems expertise makes that pairing work.",
+    "date": "2026-12-16",
+    "tags": [
+      "teams",
+      "strategy"
+    ]
+  },
+  {
+    "word": "restitution",
+    "pronunciation": "res-tih-TOO-shuhn",
+    "ipa": "ˌrɛstɪˈtuʃən",
+    "soundsLike": "Res like rest without t; tih like tip without p; TOO like too; shuhn like the end of solution.",
+    "partOfSpeech": "noun",
+    "definition": "The return of something wrongfully taken, or compensation intended to restore a loss.",
+    "origin": "From Latin restitutio, restoration, from restituere, to set up again or restore.",
+    "nuance": "Centers on restoring what was lost, not punishing the wrongdoer. An apology alone is not restitution, and restitution is distinct from a fine.",
+    "example": "If we billed customers twice, restitution starts with returning the extra charges, not offering a discount on renewal.",
+    "date": "2026-12-16",
+    "tags": [
+      "accountability",
+      "law"
+    ]
+  },
+  {
+    "word": "unalloyed",
+    "pronunciation": "un-uh-LOYD",
+    "ipa": "ˌʌnəˈlɔɪd",
+    "soundsLike": "Un like the start of undo; uh like a; LOYD like Lloyd.",
+    "partOfSpeech": "adjective",
+    "definition": "Not mixed with or diminished by another element or feeling.",
+    "origin": "From un- and alloyed; alloy entered English through French from a Latin root meaning to bind together.",
+    "nuance": "Usually figurative, as in unalloyed joy or an unalloyed success. Stronger than mostly positive: it explicitly rules out a complicating downside.",
+    "example": "The latency improvement is real, but with infrastructure costs up that much, I would not call it an unalloyed success.",
+    "date": "2026-12-16",
+    "tags": [
+      "evaluation",
+      "expression"
+    ]
+  },
+  {
+    "word": "anaphora",
+    "pronunciation": "uh-NAF-er-uh",
+    "ipa": "əˈnæfərə",
+    "soundsLike": "Uh like a; NAF rhymes with laugh; er like the end of runner; uh like a.",
+    "partOfSpeech": "noun",
+    "definition": "The repetition of a word or phrase at the beginnings of successive clauses or sentences.",
+    "origin": "From Greek anaphora, a carrying back, from ana-, back, and pherein, to carry.",
+    "nuance": "In rhetoric, the repeated opening creates emphasis and rhythm; repetition at the ends is epistrophe. In linguistics, anaphora also means reference back to an earlier expression.",
+    "example": "The anaphora in \"we need clearer ownership, we need faster feedback, we need fewer handoffs\" gives the closing some momentum.",
+    "date": "2026-12-16",
+    "tags": [
+      "rhetoric",
+      "writing"
+    ]
   }
 ]
