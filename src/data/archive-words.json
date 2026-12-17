@@ -12832,5 +12832,69 @@
       "rhetoric",
       "writing"
     ]
+  },
+  {
+    "word": "forestall",
+    "pronunciation": "for-STAWL",
+    "ipa": "fɔrˈstɔl",
+    "soundsLike": "For like for; STAWL like stall.",
+    "partOfSpeech": "verb",
+    "definition": "To prevent or obstruct something by acting ahead of it.",
+    "origin": "From Old English foresteall, an intervention or ambush, combining fore, before, with steall, a position.",
+    "nuance": "More specific than delay: it emphasizes anticipating an event and acting to prevent or head it off. It need not imply permanently eliminating the underlying risk.",
+    "example": "Let’s publish the migration guide now to forestall a wave of support tickets on launch day.",
+    "date": "2026-12-17",
+    "tags": [
+      "planning",
+      "communication"
+    ]
+  },
+  {
+    "word": "monopsony",
+    "pronunciation": "muh-NOP-suh-nee",
+    "ipa": "məˈnɑpsəni",
+    "soundsLike": "Muh like the start of machine; NOP rhymes with top; suh like the start of suppose; nee like knee.",
+    "partOfSpeech": "noun",
+    "definition": "A market with a single buyer, or concentrated buyer power that can depress prices paid to sellers.",
+    "origin": "Coined from Greek monos, single, and opsonia, purchase of provisions.",
+    "nuance": "The buyer-side counterpart to monopoly, which concerns seller power. Often used for labor markets where employers can hold wages below competitive levels; a dominant employer is not automatically proof of monopsony.",
+    "example": "If two employers account for most of the engineering jobs in town, monopsony power is worth considering when we compare salaries.",
+    "date": "2026-12-17",
+    "tags": [
+      "economics",
+      "labor"
+    ]
+  },
+  {
+    "word": "deflationary",
+    "pronunciation": "dih-FLAY-shuh-nair-ee",
+    "ipa": "dɪˈfleɪʃəˌnɛri",
+    "soundsLike": "Dih like the start of dismiss; FLAY like flay; shuh like the start of shush; nair like the end of questionnaire; ee like see.",
+    "partOfSpeech": "adjective",
+    "definition": "Tending to lower the general price level, or, figuratively, to reduce an exaggerated claim or sense of importance.",
+    "origin": "From deflation, built on Latin deflare, to blow away or blow down.",
+    "nuance": "In economics, deflation means falling prices, not merely slower inflation. In argument, a deflationary account explains something in less grand or mysterious terms without necessarily dismissing it.",
+    "example": "The deflationary explanation is that the demo looks smarter because the prompts are carefully curated, not because the model gained a new capability.",
+    "date": "2026-12-17",
+    "tags": [
+      "analysis",
+      "economics"
+    ]
+  },
+  {
+    "word": "acerbic",
+    "pronunciation": "uh-SUR-bik",
+    "ipa": "əˈsɝbɪk",
+    "soundsLike": "Uh like a; SUR like sir; bik rhymes with sick.",
+    "partOfSpeech": "adjective",
+    "definition": "Sharp, biting, or acid in tone, especially in criticism or humor.",
+    "origin": "From Latin acerbus, sour, bitter, or harsh.",
+    "nuance": "Describes the sting of the delivery, not the accuracy of the point. Acerbic wit can be funny, but the word usually carries more harshness than dry or wry.",
+    "example": "His review was acerbic, but buried under the sarcasm was a fair point about the album’s production.",
+    "date": "2026-12-17",
+    "tags": [
+      "tone",
+      "culture"
+    ]
   }
 ]
