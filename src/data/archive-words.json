@@ -12896,5 +12896,69 @@
       "tone",
       "culture"
     ]
+  },
+  {
+    "word": "foment",
+    "pronunciation": "foh-MENT",
+    "ipa": "foʊˈmɛnt",
+    "soundsLike": "Foh rhymes with go; MENT sounds like meant.",
+    "partOfSpeech": "verb",
+    "definition": "To stir up or encourage unrest, conflict, or another troublesome development.",
+    "origin": "From Latin fomentare, to apply a warm compress, from fomentum, a soothing application; the sense shifted toward feeding or stimulating.",
+    "nuance": "Usually takes a negative object, such as resentment or rebellion. Not a neutral substitute for foster, and unrelated to ferment despite overlapping figurative uses.",
+    "example": "Changing the promotion criteria without explaining why will only foment resentment.",
+    "date": "2026-12-18",
+    "tags": [
+      "leadership",
+      "rhetoric"
+    ]
+  },
+  {
+    "word": "improvident",
+    "pronunciation": "im-PROV-uh-duhnt",
+    "ipa": "ɪmˈprɑvədənt",
+    "soundsLike": "Im like the start of impossible; PROV rhymes with the first syllable of novel; uh like a; duhnt like the end of president.",
+    "partOfSpeech": "adjective",
+    "definition": "Failing to make sensible provision for future needs.",
+    "origin": "From Latin improvidus, not foreseeing, combining in-, not, with providere, to foresee or provide.",
+    "nuance": "More specific than careless: it concerns neglecting future consequences or resources. Do not confuse it with impoverished; someone can have ample resources and still be improvident.",
+    "example": "Signing a three-year contract before we understand our usage would be improvident.",
+    "date": "2026-12-18",
+    "tags": [
+      "planning",
+      "judgment"
+    ]
+  },
+  {
+    "word": "synchronic",
+    "pronunciation": "sin-KRON-ik",
+    "ipa": "sɪnˈkrɑnɪk",
+    "soundsLike": "Sin like sin; KRON rhymes with con; ik like the end of picnic.",
+    "partOfSpeech": "adjective",
+    "definition": "Examining a system at a particular time rather than tracing its development.",
+    "origin": "From Greek syn-, together, and chronos, time; established as an analytical term in linguistics.",
+    "nuance": "Contrasts with diachronic, which follows change over time. Synchronic describes the perspective of an analysis, not necessarily events happening simultaneously or systems being synchronized.",
+    "example": "The survey gives us a synchronic view of engineering culture, not an explanation of how it got this way.",
+    "date": "2026-12-18",
+    "tags": [
+      "analysis",
+      "language"
+    ]
+  },
+  {
+    "word": "sotto voce",
+    "pronunciation": "sah-toh VOH-chay",
+    "ipa": "ˌsɑtoʊ ˈvoʊtʃeɪ",
+    "soundsLike": "Sah like the start of soccer; toh rhymes with go; VOH rhymes with show; chay rhymes with day and starts like chair.",
+    "partOfSpeech": "adverb",
+    "definition": "In a low, quiet voice, often as an aside.",
+    "origin": "Italian for under the voice, from sotto, under, and voce, voice.",
+    "nuance": "Suggests deliberately lowered volume, not necessarily a literal whisper. Also a musical direction for subdued delivery; it does not inherently mean confidential or sarcastic.",
+    "example": "He added, sotto voce, that the live demo was doing a lot of heavy lifting.",
+    "date": "2026-12-18",
+    "tags": [
+      "communication",
+      "music"
+    ]
   }
 ]
