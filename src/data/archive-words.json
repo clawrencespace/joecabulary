@@ -12960,5 +12960,69 @@
       "communication",
       "music"
     ]
+  },
+  {
+    "word": "presupposition",
+    "pronunciation": "pree-sup-uh-ZIH-shuhn",
+    "ipa": "ˌprisʌpəˈzɪʃən",
+    "soundsLike": "Pree sounds like pre in preview; sup like supper; ZIH like zip without the p; shuhn like the end of discussion.",
+    "partOfSpeech": "noun",
+    "definition": "An assumption taken for granted as the starting point of a statement or argument.",
+    "origin": "From Latin prae-, before, and supponere, to put under or assume.",
+    "nuance": "Unlike a conclusion, it is already assumed when reasoning begins. A question can embed one: asking why a rollout failed assumes that it failed.",
+    "example": "The presupposition here is that every team needs the same release process, and I am not convinced that is true.",
+    "date": "2026-12-19",
+    "tags": [
+      "reasoning",
+      "communication"
+    ]
+  },
+  {
+    "word": "indefeasible",
+    "pronunciation": "in-di-FEE-zuh-buhl",
+    "ipa": "ˌɪndɪˈfizəbəl",
+    "soundsLike": "In like in; di like the start of divide; FEE like fee; zuh like the middle of visible; buhl like the end of workable.",
+    "partOfSpeech": "adjective",
+    "definition": "Not subject to being defeated, revoked, or invalidated.",
+    "origin": "From in-, not, and defeasible, ultimately from Old French desfaire, to undo.",
+    "nuance": "Stronger than secure or persuasive; especially used of rights and titles that cannot be set aside. In reasoning, an indefeasible claim admits no defeating exception.",
+    "example": "The contract gives us access, but not an indefeasible right to keep using the data forever.",
+    "date": "2026-12-19",
+    "tags": [
+      "law",
+      "reasoning"
+    ]
+  },
+  {
+    "word": "concessive",
+    "pronunciation": "kuhn-SES-iv",
+    "ipa": "kənˈsɛsɪv",
+    "soundsLike": "Kuhn like the start of concern; SES rhymes with mess; iv like the end of active.",
+    "partOfSpeech": "adjective",
+    "definition": "Acknowledging a point while maintaining a contrasting main claim.",
+    "origin": "From Latin concedere, to yield or grant, through concession.",
+    "nuance": "A concessive clause, often introduced by although or even though, grants a point without surrendering the argument. It is not simply conciliatory or apologetic.",
+    "example": "I would use a concessive opening: although the migration ran late, it eliminated our biggest operational risk.",
+    "date": "2026-12-19",
+    "tags": [
+      "rhetoric",
+      "writing"
+    ]
+  },
+  {
+    "word": "effervescent",
+    "pronunciation": "ef-er-VES-uhnt",
+    "ipa": "ˌɛfərˈvɛsənt",
+    "soundsLike": "Ef like the letter F; er like the end of summer; VES like vest without the t; uhnt like the end of pleasant.",
+    "partOfSpeech": "adjective",
+    "definition": "Bubbling with gas, or lively and exuberant in manner.",
+    "origin": "From Latin effervescere, to begin boiling up, from ex-, out, and fervescere, to grow hot.",
+    "nuance": "Figuratively describes sparkling energy and enthusiasm, not merely competence or optimism. Literally, the bubbles come from escaping gas, not necessarily boiling.",
+    "example": "The new host is effervescent without turning every interview into a pep rally.",
+    "date": "2026-12-19",
+    "tags": [
+      "culture",
+      "description"
+    ]
   }
 ]
