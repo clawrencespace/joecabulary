@@ -13024,5 +13024,69 @@
       "culture",
       "description"
     ]
+  },
+  {
+    "word": "extenuate",
+    "pronunciation": "ik-STEN-yoo-ayt",
+    "ipa": "ɪkˈstɛnjuˌeɪt",
+    "soundsLike": "Ik like the start of extent; STEN rhymes with ten; yoo like you; ayt like eight.",
+    "partOfSpeech": "verb",
+    "definition": "To lessen the seriousness or blameworthiness of an offense or fault.",
+    "origin": "From Latin extenuare, to make thin or diminish, from tenuis, thin.",
+    "nuance": "Extenuating circumstances reduce culpability; they do not erase the facts or fully excuse the conduct. Not a synonym for extending something.",
+    "example": "The staffing shortage may extenuate the missed deadline, but it does not excuse hiding the risk.",
+    "date": "2026-12-20",
+    "tags": [
+      "judgment",
+      "accountability"
+    ]
+  },
+  {
+    "word": "obsolescence",
+    "pronunciation": "ob-suh-LES-uhns",
+    "ipa": "ˌɑbsəˈlɛsəns",
+    "soundsLike": "Ob like the start of obstacle; suh like the start of support; LES like less; uhns like the end of sentence.",
+    "partOfSpeech": "noun",
+    "definition": "The process of becoming outdated or no longer useful.",
+    "origin": "From Latin obsolescere, to fall out of use or grow old.",
+    "nuance": "Something can become obsolete while still functioning perfectly. Depreciation concerns declining value; obsolescence concerns declining relevance or usefulness.",
+    "example": "My concern is not whether the hardware will break; it is whether software obsolescence will make it useless first.",
+    "date": "2026-12-20",
+    "tags": [
+      "technology",
+      "strategy"
+    ]
+  },
+  {
+    "word": "punitive",
+    "pronunciation": "PYOO-nuh-tiv",
+    "ipa": "ˈpjunətɪv",
+    "soundsLike": "PYOO like pew; nuh like the start of nothing; tiv like the end of active.",
+    "partOfSpeech": "adjective",
+    "definition": "Intended as punishment, or so severe that it feels like punishment.",
+    "origin": "From Latin punire, to punish, through French punitif.",
+    "nuance": "Distinguishes punishment from correction or compensation. A demanding requirement is not necessarily punitive unless its purpose or severity supports that description.",
+    "example": "We need a review process that catches mistakes without making every rollback feel punitive.",
+    "date": "2026-12-20",
+    "tags": [
+      "leadership",
+      "policy"
+    ]
+  },
+  {
+    "word": "contrapuntal",
+    "pronunciation": "kon-truh-PUN-tuhl",
+    "ipa": "ˌkɑntrəˈpʌntəl",
+    "soundsLike": "Kon like con; truh like the start of trust without st; PUN like pun; tuhl like the end of rental.",
+    "partOfSpeech": "adjective",
+    "definition": "Using independent melodic lines that sound together; figuratively, interweaving distinct voices or themes.",
+    "origin": "From Italian contrappunto, counterpoint, ultimately Latin punctus contra punctum, point against point.",
+    "nuance": "More specific than layered or harmonious: the lines retain melodic independence. Figurative use suggests interacting perspectives, not simply opposition.",
+    "example": "I like how the contrapuntal guitar parts each have their own melody without crowding the singer.",
+    "date": "2026-12-20",
+    "tags": [
+      "music",
+      "culture"
+    ]
   }
 ]

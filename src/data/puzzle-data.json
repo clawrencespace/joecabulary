@@ -1991,5 +1991,86 @@
         "direction": "across"
       }
     ]
+  },
+  {
+    "slug": "sunday-2026-12-20",
+    "title": "Forestall Effects",
+    "eyebrow": "Sunday No. 026 · Live",
+    "date": "December 20, 2026",
+    "size": 15,
+    "entries": [
+      {
+        "number": 1,
+        "answer": "IMPROVIDENT",
+        "clue": "Failing to make sensible provision for future needs",
+        "row": 1,
+        "col": 1,
+        "direction": "across"
+      },
+      {
+        "number": 2,
+        "answer": "PRESUPPOSITION",
+        "clue": "An assumption taken for granted as the starting point of a statement or argument",
+        "row": 1,
+        "col": 3,
+        "direction": "down"
+      },
+      {
+        "number": 3,
+        "answer": "DEFLATIONARY",
+        "clue": "Tending to lower the general price level, or, figuratively, to reduce an exaggerated claim or sense of importance",
+        "row": 2,
+        "col": 13,
+        "direction": "down"
+      },
+      {
+        "number": 4,
+        "answer": "INDEFEASIBLE",
+        "clue": "Not subject to being defeated, revoked, or invalidated",
+        "row": 3,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "number": 5,
+        "answer": "FORESTALL",
+        "clue": "To prevent or obstruct something by acting ahead of it",
+        "row": 5,
+        "col": 5,
+        "direction": "across"
+      },
+      {
+        "number": 6,
+        "answer": "COMPLEMENTARITY",
+        "clue": "A relationship in which different things enhance one another by supplying what the other lacks",
+        "row": 7,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "number": 7,
+        "answer": "EPISTEMOLOGY",
+        "clue": "The study of knowledge: its sources, justification, and limits",
+        "row": 9,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "number": 8,
+        "answer": "CONTRAPUNTAL",
+        "clue": "Using independent melodic lines that sound together; figuratively, interweaving distinct voices or themes",
+        "row": 11,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "number": 9,
+        "answer": "OBSOLESCENCE",
+        "clue": "The process of becoming outdated or no longer useful",
+        "row": 13,
+        "col": 0,
+        "direction": "across"
+      }
+    ]
   }
 ]
