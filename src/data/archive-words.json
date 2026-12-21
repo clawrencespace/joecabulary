@@ -13088,5 +13088,69 @@
       "music",
       "culture"
     ]
+  },
+  {
+    "word": "substitutability",
+    "pronunciation": "sub-stuh-too-tuh-BIL-uh-tee",
+    "ipa": "ˌsʌbstəˌtutəˈbɪləti",
+    "soundsLike": "Sub like submarine; stuh like the start of stumble; too like two; tuh like the start of today; BIL like bill; uh like the start of about; tee like tea.",
+    "partOfSpeech": "noun",
+    "definition": "The degree to which one thing can replace another for a particular purpose.",
+    "origin": "From substitute, ultimately Latin substituere, to put in place of, plus the capacity suffix -ability.",
+    "nuance": "Always ask: a substitute for which use? Two products can be substitutes for one task but complements for another; similarity alone does not establish substitutability.",
+    "example": "Before we consolidate those tools, I want to test their substitutability on the workflows people actually use.",
+    "date": "2026-12-21",
+    "tags": [
+      "technology",
+      "economics"
+    ]
+  },
+  {
+    "word": "disputatious",
+    "pronunciation": "dis-pyoo-TAY-shuhs",
+    "ipa": "ˌdɪspjuˈteɪʃəs",
+    "soundsLike": "Dis like dismiss; pyoo like pew; TAY rhymes with day; shuhs like the end of gracious.",
+    "partOfSpeech": "adjective",
+    "definition": "Inclined to argue or engage in persistent debate.",
+    "origin": "From Latin disputare, to discuss or examine, through disputation.",
+    "nuance": "Describes a tendency or manner, often critically; someone can disagree thoughtfully without being disputatious. Not the same as disputable, meaning open to question.",
+    "example": "I appreciate a skeptical review, but the meeting got so disputatious that we never made a decision.",
+    "date": "2026-12-21",
+    "tags": [
+      "leadership",
+      "rhetoric"
+    ]
+  },
+  {
+    "word": "apportionment",
+    "pronunciation": "uh-POR-shuhn-muhnt",
+    "ipa": "əˈpɔrʃənmənt",
+    "soundsLike": "Uh like the start of about; POR like pore; shuhn like the end of motion; muhnt like the end of payment.",
+    "partOfSpeech": "noun",
+    "definition": "The division and allocation of a total among recipients or categories.",
+    "origin": "From apportion, via French apportionner, ultimately Latin portio, a share.",
+    "nuance": "Emphasizes how a whole is divided, not necessarily equal or fair shares. In politics it specifically includes allocating legislative seats among geographic areas.",
+    "example": "The total budget is reasonable; the apportionment between maintenance and new development is what I want to revisit.",
+    "date": "2026-12-21",
+    "tags": [
+      "management",
+      "policy"
+    ]
+  },
+  {
+    "word": "evocative",
+    "pronunciation": "ih-VAH-kuh-tiv",
+    "ipa": "ɪˈvɑkətɪv",
+    "soundsLike": "Ih like the start of event; VAH rhymes with spa; kuh like the start of collect; tiv like the end of active.",
+    "partOfSpeech": "adjective",
+    "definition": "Bringing particular feelings, memories, or images vividly to mind.",
+    "origin": "From Latin evocare, to call forth, from ex-, out, and vocare, to call.",
+    "nuance": "Usually evocative of something, or evocative on its own. Distinguish evocative, which calls something to mind, from provocative, which challenges or incites a reaction.",
+    "example": "That guitar tone is really evocative of the records I grew up with, without sounding like a straight imitation.",
+    "date": "2026-12-21",
+    "tags": [
+      "music",
+      "language"
+    ]
   }
 ]
