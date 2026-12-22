@@ -13152,5 +13152,69 @@
       "music",
       "language"
     ]
+  },
+  {
+    "word": "conjecture",
+    "pronunciation": "kuhn-JEK-cher",
+    "ipa": "kənˈdʒɛktʃɚ",
+    "soundsLike": "Kuhn like the start of contain; JEK like the start of check with a j sound; cher like the end of teacher.",
+    "partOfSpeech": "noun",
+    "definition": "A conclusion or explanation proposed on incomplete evidence.",
+    "origin": "From Latin coniectura, a guess, from conicere, to throw together.",
+    "nuance": "Not necessarily a wild guess: a conjecture can be well motivated but remains unproved. In mathematics, it names a proposition not yet proved or disproved.",
+    "example": "My conjecture is that the slowdown comes from contention, but we need a trace before we call that the cause.",
+    "date": "2026-12-22",
+    "tags": [
+      "analysis",
+      "technology"
+    ]
+  },
+  {
+    "word": "subterfuge",
+    "pronunciation": "SUB-ter-fyooj",
+    "ipa": "ˈsʌbtɚˌfjudʒ",
+    "soundsLike": "SUB like submarine; ter like the end of butter; fyooj like the last syllable of refuge.",
+    "partOfSpeech": "noun",
+    "definition": "Deception used to conceal an intention or evade a difficulty.",
+    "origin": "From Latin subterfugere, to escape secretly, combining subter, beneath, and fugere, to flee.",
+    "nuance": "Implies deliberate concealment or evasion, not merely tact, privacy, or an indirect approach. A strong accusation when applied to someone’s conduct.",
+    "example": "If the price is going up, we should say so directly instead of hiding it behind billing subterfuge.",
+    "date": "2026-12-22",
+    "tags": [
+      "rhetoric",
+      "business"
+    ]
+  },
+  {
+    "word": "exorbitant",
+    "pronunciation": "ig-ZOR-buh-tuhnt",
+    "ipa": "ɪɡˈzɔrbətənt",
+    "soundsLike": "Ig like the start of ignore; ZOR rhymes with more; buh like the start of balloon; tuhnt like the end of important.",
+    "partOfSpeech": "adjective",
+    "definition": "Unreasonably high or excessive, especially in price or demands.",
+    "origin": "From Latin exorbitare, to leave the track, from ex-, out of, and orbita, a wheel track.",
+    "nuance": "Stronger than expensive: it judges an amount to exceed reasonable bounds. A large but justified cost is not necessarily exorbitant.",
+    "example": "The tool is useful, but the renewal quote is exorbitant for the number of people who actually use it.",
+    "date": "2026-12-22",
+    "tags": [
+      "business",
+      "judgment"
+    ]
+  },
+  {
+    "word": "sonorous",
+    "pronunciation": "SAH-ner-uhs",
+    "ipa": "ˈsɑnɚəs",
+    "soundsLike": "SAH rhymes with spa; ner like the end of runner; uhs like the end of famous.",
+    "partOfSpeech": "adjective",
+    "definition": "Having a deep, full, resonant sound.",
+    "origin": "From Latin sonorus, resounding, from sonor, sound, related to sonare, to sound.",
+    "nuance": "Describes resonance and fullness, not simply loudness or a low pitch. Applied to language, it can suggest grand-sounding delivery without much substance.",
+    "example": "That sonorous baritone gives the song a weight the acoustic version never quite had.",
+    "date": "2026-12-22",
+    "tags": [
+      "music",
+      "language"
+    ]
   }
 ]
