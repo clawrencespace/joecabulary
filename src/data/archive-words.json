@@ -13216,5 +13216,69 @@
       "music",
       "language"
     ]
+  },
+  {
+    "word": "exonerate",
+    "pronunciation": "ig-ZAH-nuh-rayt",
+    "ipa": "ɪɡˈzɑnəˌreɪt",
+    "soundsLike": "Ig like the start of ignore; ZAH rhymes with spa; nuh like the start of another; rayt like rate.",
+    "partOfSpeech": "verb",
+    "definition": "To clear someone of blame or responsibility for wrongdoing.",
+    "origin": "From Latin exonerare, to relieve of a burden, from ex-, off, and onus, burden.",
+    "nuance": "Stronger than finding insufficient evidence to punish: it conveys clearing blame. An acquittal does not necessarily exonerate someone.",
+    "example": "The incident review exonerated the on-call engineer; the deployment process was the problem.",
+    "date": "2026-12-23",
+    "tags": [
+      "accountability",
+      "judgment"
+    ]
+  },
+  {
+    "word": "sublinear",
+    "pronunciation": "sub-LIN-ee-er",
+    "ipa": "sʌbˈlɪniɚ",
+    "soundsLike": "Sub like submarine; LIN like the start of linen; ee like see; er like the end of teacher.",
+    "partOfSpeech": "adjective",
+    "definition": "Growing more slowly than a directly proportional increase in the input.",
+    "origin": "From sub-, below, and linear, from Latin linea, line.",
+    "nuance": "In algorithm analysis, growth asymptotically slower than n, such as logarithmic growth. Not the same as a small linear coefficient: 0.1n is still linear.",
+    "example": "The lookup cost is sublinear, but returning every matching record still takes time proportional to the result count.",
+    "date": "2026-12-23",
+    "tags": [
+      "technology",
+      "scaling"
+    ]
+  },
+  {
+    "word": "arch",
+    "pronunciation": "ARCH",
+    "ipa": "ɑrtʃ",
+    "soundsLike": "Exactly like arch in archway; rhymes with march.",
+    "partOfSpeech": "adjective",
+    "definition": "Knowingly playful or teasing, often with an ironic edge.",
+    "origin": "From the noun arch meaning a chief or master, ultimately Greek arkhos, leader; the mischievous sense developed later.",
+    "nuance": "Describes a knowing tone or manner, not architectural shape. It can suggest wit, but also a self-conscious cleverness that feels affected.",
+    "example": "The review was a little too arch for me; I wanted to know whether the album was actually good.",
+    "date": "2026-12-23",
+    "tags": [
+      "culture",
+      "tone"
+    ]
+  },
+  {
+    "word": "beneficent",
+    "pronunciation": "buh-NEF-uh-suhnt",
+    "ipa": "bəˈnɛfəsənt",
+    "soundsLike": "Buh like the start of banana; NEF rhymes with chef; uh like the start of about; suhnt like the end of innocent.",
+    "partOfSpeech": "adjective",
+    "definition": "Doing good or producing beneficial effects, especially through generous action.",
+    "origin": "From Latin beneficent-, from bene, well, and facere, to do.",
+    "nuance": "Emphasizes doing good; benevolent emphasizes wishing others well. Beneficial is the more neutral word for something useful or advantageous.",
+    "example": "The foundation has been a beneficent force in the neighborhood, funding programs that otherwise would have closed.",
+    "date": "2026-12-23",
+    "tags": [
+      "ethics",
+      "community"
+    ]
   }
 ]
