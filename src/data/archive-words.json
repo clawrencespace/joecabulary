@@ -13280,5 +13280,69 @@
       "ethics",
       "community"
     ]
+  },
+  {
+    "word": "incidental",
+    "pronunciation": "in-sih-DEN-tuhl",
+    "ipa": "ˌɪnsɪˈdɛntəl",
+    "soundsLike": "In like in; sih like the start of sit; DEN like den; tuhl like the end of rental.",
+    "partOfSpeech": "adjective",
+    "definition": "Occurring as a secondary or minor accompaniment rather than as the main purpose or concern.",
+    "origin": "From Medieval Latin incidentalis, from Latin incidere, to fall upon or happen.",
+    "nuance": "Incidental means secondary, not necessarily accidental. An incidental benefit can be entirely predictable; incidental to identifies the main activity it accompanies.",
+    "example": "The cost savings are incidental to the real goal: making deployments safer.",
+    "date": "2026-12-24",
+    "tags": [
+      "priorities",
+      "analysis"
+    ]
+  },
+  {
+    "word": "admonish",
+    "pronunciation": "ad-MAH-nish",
+    "ipa": "ədˈmɑnɪʃ",
+    "soundsLike": "Ad like the unstressed start of advise; MAH rhymes with spa; nish rhymes with dish.",
+    "partOfSpeech": "verb",
+    "definition": "To warn or reprimand someone firmly, often while urging better conduct.",
+    "origin": "From Latin admonere, to remind or warn, from ad-, toward, and monere, to advise.",
+    "nuance": "Usually carries corrective authority, unlike merely advising. Admonish someone for a lapse or admonish them to take care; it need not mean an angry scolding.",
+    "example": "I would rather fix the review process than admonish people for missing the same issue.",
+    "date": "2026-12-24",
+    "tags": [
+      "leadership",
+      "communication"
+    ]
+  },
+  {
+    "word": "pluralism",
+    "pronunciation": "PLOOR-uh-liz-um",
+    "ipa": "ˈplʊrəˌlɪzəm",
+    "soundsLike": "PLOOR rhymes with lure; uh like the start of about; liz like Liz; um like the hesitation um.",
+    "partOfSpeech": "noun",
+    "definition": "The coexistence and recognition of multiple distinct groups, beliefs, or approaches within a shared system.",
+    "origin": "From plural, ultimately Latin pluralis, relating to more than one, plus -ism.",
+    "nuance": "More than diversity as a head count: often implies room for meaningful participation or competing perspectives. It does not require treating every claim as equally true.",
+    "example": "I value pluralism on the team, but we still need a shared standard for evaluating evidence.",
+    "date": "2026-12-24",
+    "tags": [
+      "culture",
+      "governance"
+    ]
+  },
+  {
+    "word": "piquant",
+    "pronunciation": "PEE-kuhnt",
+    "ipa": "ˈpikənt",
+    "soundsLike": "PEE like pea; kuhnt like the final syllable of vacant.",
+    "partOfSpeech": "adjective",
+    "definition": "Pleasantly sharp in flavor, or engagingly provocative and intriguing.",
+    "origin": "From French piquant, the present participle of piquer, to prick or sting.",
+    "nuance": "Can describe a tangy sauce or an intriguing irony. It suggests an appealing edge, not necessarily chili heat; do not confuse it with poignant, emotionally moving.",
+    "example": "There is a piquant irony in a productivity app that sends that many notifications.",
+    "date": "2026-12-24",
+    "tags": [
+      "culture",
+      "rhetoric"
+    ]
   }
 ]
