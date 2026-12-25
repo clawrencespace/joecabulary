@@ -13344,5 +13344,69 @@
       "culture",
       "rhetoric"
     ]
+  },
+  {
+    "word": "subsidiary",
+    "pronunciation": "sub-SID-ee-air-ee",
+    "ipa": "səbˈsɪdiˌɛri",
+    "soundsLike": "sub like the start of subtract; SID like Sid; ee like see; air like air; ee like see.",
+    "partOfSpeech": "adjective",
+    "definition": "Secondary or supporting rather than primary.",
+    "origin": "From Latin subsidiarius, serving as a reserve or support, from subsidium, assistance.",
+    "nuance": "A subsidiary question is subordinate to the main one, not necessarily unimportant. As a noun in business, a subsidiary is a company controlled by another company—not merely an affiliated business.",
+    "example": "The tooling question is subsidiary to deciding who owns the deployment process.",
+    "date": "2026-12-25",
+    "tags": [
+      "priorities",
+      "business"
+    ]
+  },
+  {
+    "word": "curtail",
+    "pronunciation": "ker-TAYL",
+    "ipa": "kɚˈteɪl",
+    "soundsLike": "ker like the end of worker; TAYL like tail.",
+    "partOfSpeech": "verb",
+    "definition": "To reduce the extent or duration of something, often by cutting it short.",
+    "origin": "From Middle English curtailen, to shorten, influenced by Old French court, short, and English tail.",
+    "nuance": "Usually implies a deliberate or imposed reduction, not necessarily complete elimination. Curtailing access is less absolute than revoking it.",
+    "example": "We can curtail the meeting schedule without losing the conversations that actually matter.",
+    "date": "2026-12-25",
+    "tags": [
+      "leadership",
+      "efficiency"
+    ]
+  },
+  {
+    "word": "circumstantial",
+    "pronunciation": "ser-kum-STAN-shuhl",
+    "ipa": "ˌsɝkəmˈstænʃəl",
+    "soundsLike": "ser like sir; kum like come; STAN like Stan; shuhl like the end of initial.",
+    "partOfSpeech": "adjective",
+    "definition": "Based on surrounding facts that support an inference rather than directly establish the point at issue.",
+    "origin": "From Latin circumstantia, surrounding conditions, from circum, around, and stare, to stand.",
+    "nuance": "Circumstantial evidence is indirect, not inherently weak or unreliable. Several independent circumstances can support a strong conclusion; the word does not mean coincidental.",
+    "example": "The timing is circumstantial evidence that the release caused the spike, but we should check the logs.",
+    "date": "2026-12-25",
+    "tags": [
+      "evidence",
+      "analysis"
+    ]
+  },
+  {
+    "word": "ebullient",
+    "pronunciation": "ih-BUHL-yuhnt",
+    "ipa": "ɪˈbʌljənt",
+    "soundsLike": "ih like the start of it; BUHL like the start of bubble; yuhnt like the end of brilliant with a y sound.",
+    "partOfSpeech": "adjective",
+    "definition": "Overflowing with cheerful enthusiasm or excitement.",
+    "origin": "From Latin ebullire, to bubble out or boil over, from e-, out, and bullire, to boil.",
+    "nuance": "Describes visibly expressed enthusiasm, not merely private optimism. More exuberant than upbeat; it can describe a person, a mood, or a performance.",
+    "example": "She was ebullient about the concert, and now I wish I had gone.",
+    "date": "2026-12-25",
+    "tags": [
+      "temperament",
+      "culture"
+    ]
   }
 ]
